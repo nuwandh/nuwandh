@@ -6,14 +6,16 @@ I'm a BSc (Hons) IT undergraduate specializing in Artificial Intelligence (2024�
 
 ---
 
-## 🛠 Tech Stack
+## 🛠️ Tech Stack & Tools
 
-**Languages:** Java · C# · JavaScript · TypeScript · Python · Dart · HTML/CSS
-**Frontend & Mobile:** React · Next.js · Tailwind CSS · Flutter
-**Backend:** ASP.NET Core · Node.js · Express · FastAPI · Spring Boot
-**Data:** PostgreSQL · MongoDB · Supabase (pgvector)
-**AI:** Gemini API · LangGraph · RAG
-**Tools:** Git · GitHub Actions · Docker · Vercel
+| Category | Technologies |
+|---|---|
+| **Languages** | Java, Python, JavaScript, TypeScript, C#, SQL |
+| **Backend Frameworks & API** | Spring Boot, ASP.NET Core, FastAPI, Node.js, Express.js, REST APIs |
+| **Web & Mobile** | React, React Native, Flutter, Tailwind CSS |
+| **AI/ML & LLM** | LangChain, LangGraph, Scikit-learn, RAG, MCP, HuggingFace, Bedrock |
+| **Cloud & DevOps** | Docker, Nginx, Git/GitHub, AWS, Postman, Vercel, Railway |
+| **Databases** | MongoDB, PostgreSQL, MySQL, ChromaDB, Supabase |
 
 ---
 
